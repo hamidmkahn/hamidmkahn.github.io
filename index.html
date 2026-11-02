@@ -139,6 +139,7 @@ nav.links a:hover { color: var(--fg); }
 .card p { color: var(--muted); }
 .result { justify-self: start; display: inline-flex; align-items: center; gap: 8px; font-size: .8rem; font-weight: 600; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font-variant-numeric: tabular-nums; }
 .result .dot { background: var(--ok); }
+.card.wide { grid-column: 1 / -1; }
 @media (max-width: 760px) { .cards { grid-template-columns: 1fr; } }
 
 /* approach */
@@ -196,6 +197,7 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--band-muted) 30%, t
     <a class="brand" href="#top"><span class="mono">HK</span>Hamid Khan</a>
     <nav class="links" aria-label="Sections">
       <a href="#bring">Results</a>
+      <a href="#lead">How I lead</a>
       <a href="#approach">Approach</a>
       <a href="ai-governance.html">Point of view</a>
       <a href="#experience">Experience</a>
@@ -258,6 +260,12 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--band-muted) 30%, t
           <span class="result"><span class="dot"></span>99% change success · 90% faster detection</span>
         </article>
         <article class="card">
+          <span class="tag">Governance and readiness</span>
+          <h3>Ready before it goes live.</h3>
+          <p>I ran the go/no-go change approval meetings, wrote RACIs so every team, contractor and vendor knew who owned what, and planned and facilitated training and user communications for new rollouts and enhancements.</p>
+          <span class="result"><span class="dot"></span>Go/no-go · RACIs · training and communications</span>
+        </article>
+        <article class="card">
           <span class="tag">Financial stewardship</span>
           <h3>Technology spend that pays back.</h3>
           <p>I owned budget, vendors and contracts, and worked with product, architecture and C-suite leaders to turn operational risk into roadmaps they were willing to fund. Vendor consolidation and optimization saved $1.5M a year, and IBM's ZOPD program avoided about $5M more.</p>
@@ -269,12 +277,39 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--band-muted) 30%, t
           <p>I worked on technology integration for mergers and acquisitions at both FICO and Charlotte Russe, including customer, billing and order systems. At FICO I also worked on the analytics and data platform behind FICO Scores.</p>
           <span class="result"><span class="dot"></span>Integrations at two companies</span>
         </article>
-        <article class="card">
+        <article class="card wide">
           <span class="tag">Retail and order-to-cash</span>
           <h3>Orders kept flowing for 500+ stores.</h3>
           <p>At Charlotte Russe my team ran the e-commerce, order management, point-of-sale and fulfillment systems. I directed the data center relocation and the move to Microsoft Azure without closing a store, and owned disaster recovery, all under PCI and SOX.</p>
           <span class="result"><span class="dot"></span>500+ stores kept running</span>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="lead">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How I lead</span>
+        <h2>Leading people, not managing tasks</h2>
+      </div>
+      <div class="rows">
+        <div class="row">
+          <h3>I hire well, then trust people.</h3>
+          <p>I've hired engineers, team leads and managers, set clear goals with them and let them own their work. I'm not a micromanager.</p>
+        </div>
+        <div class="row">
+          <h3>I back my team.</h3>
+          <p>I stay close enough to remove obstacles and coach when it helps, and the credit goes to the people who did the work. I've led teams for 14 years, and my direct reports at FICO included managers.</p>
+        </div>
+        <div class="row">
+          <h3>I fix the cause, not the symptom.</h3>
+          <p>When something keeps breaking, we find out why. That's how repeat incidents at FICO fell from 66% to 10%.</p>
+        </div>
+        <div class="row">
+          <h3>I build what's missing.</h3>
+          <p>When we put AI into production there was no governance model for it, so I designed one. The automation never caused an incident.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -330,7 +365,7 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--band-muted) 30%, t
           <div class="what">
             <span class="org">FICO</span>
             <span class="role">Senior Digital Transformation Leader, End-to-End Technology Operations</span>
-            <p>Led the transformation, availability and security of FICO's SaaS decision intelligence platforms, used by internal and external clients in global financial services. Organization of 10 direct reports and 57+ contractors across 3 continents and 4 countries, covering the service desk and client support, SRE, network, infrastructure, mainframe, storage, backup and service management. Put AI agents and autonomous remediation into production, owned budget and vendors, and worked on M&amp;A integration and the analytics and data platform behind FICO Scores.</p>
+            <p>Led the transformation, availability and security of FICO's SaaS decision intelligence platforms, used by external clients in global financial services. Organization of 10 direct reports and 57+ contractors across 3 continents and 4 countries, covering the service desk and client support, SRE, network, infrastructure, mainframe, storage, backup and service management. Put AI agents and autonomous remediation into production, owned budget and vendors, and worked on M&amp;A integration and the analytics and data platform behind FICO Scores.</p>
           </div>
         </div>
         <div class="job">
@@ -375,7 +410,7 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--band-muted) 30%, t
       <span class="eyebrow">Contact</span>
       <h2>Let's talk.</h2>
       <p class="open">Open to Executive Director and Senior Director roles in digital transformation, AI strategy and technology operations.</p>
-      <p>Based in Minneapolis. Open to remote, hybrid and travel.</p>
+      <p>Available now. Based in Minneapolis, and open to remote, hybrid, onsite and travel.</p>
       <div class="actions">
         <button class="btn solid" id="copy-email" type="button">hamid.khan4153@gmail.com</button>
         <a class="btn" href="https://www.linkedin.com/in/hamid-m-khan-b2042654/" target="_blank" rel="noopener">LinkedIn</a>
