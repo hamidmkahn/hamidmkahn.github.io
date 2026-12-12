@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How We Let AI Change Production Without an Incident | Hamid Khan</title>
-<meta name="description" content="Hamid Khan on putting AI into production in a regulated company: build the controls first, let automation earn autonomy, and measure what it returns.">
+<meta name="description" content="Hamid Khan on putting AI into production in a regulated company: build the controls first, let automation earn trust, and measure what it returns.">
 <link rel="canonical" href="https://hamidmkahn.github.io/ai-governance.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2314161b'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='24' fill='%23f6f6f3'%3EHK%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://hamidmkahn.github.io/ai-governance.html">
 <meta property="og:title" content="How we let AI change production without an incident">
-<meta property="og:description" content="Build the controls first, let automation earn autonomy, and measure what it returns. Hamid Khan on governed AI at FICO.">
+<meta property="og:description" content="Build the controls first, let automation earn trust, and measure what it returns. Hamid Khan on governed AI at FICO.">
 <meta property="og:image" content="https://hamidmkahn.github.io/photo.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,18 +66,18 @@ li { margin-bottom: 8px; }
 
   <p>Every executive I talk to wants AI working in their operations. Most of them have the same worry: what happens the first time it gets something wrong in production, in front of clients and auditors?</p>
 
-  <p>At FICO our SaaS platforms supported financial services clients around the world, and we worked under SOX, PCI-DSS and NIST. Nothing reached production without someone being able to explain why it was safe. So when we decided to let AI patch our servers on its own, we started with the controls.</p>
+  <p>At FICO our SaaS platforms supported financial services clients around the world, and we worked under SOX, PCI-DSS and NIST. Nothing reached production without someone being able to explain why it was safe. So when we decided to let AI take over server patching, we started with the controls.</p>
 
   <h2>Start with a job people already dislike</h2>
   <p>Patching mainframe, UNIX, Linux and Windows servers took days. It was repetitive, it mattered for compliance, and the steps were well understood. That made it a good first candidate. When the work is already defined, you can tell whether the automation is doing it right.</p>
-  <p>The system we built checks each server before patching, decides the order from live telemetry, confirms the server is healthy afterward and rolls back on its own if something is off.</p>
+  <p>The system we built checks each server before patching, decides the order from live telemetry, confirms the server is healthy afterward and rolls back automatically if something is off. A person still made the final go/no-go call before anything reached production.</p>
 
   <h2>Give the automation a referee</h2>
-  <p>Before anything ran unattended, every automated change had to clear three checks:</p>
+  <p>Every automated change had to clear three checks:</p>
   <ul>
     <li><b>LLM-as-a-judge review.</b> A second model reviews each proposed change before it runs.</li>
     <li><b>Architectural fitness functions.</b> Automated tests confirm the change keeps the system within the rules we've set for it.</li>
-    <li><b>Approval gates.</b> Points where the change stops until it passes, with a record of why it was allowed through.</li>
+    <li><b>Approval gates.</b> Points where the change stops until it passes, with a record of why it was allowed through. The last gate was a person's go/no-go.</li>
   </ul>
   <p>None of this slowed the work down much, and it gave us an answer whenever an auditor asked how we knew the automation was safe.</p>
 
@@ -85,15 +85,15 @@ li { margin-bottom: 8px; }
 
   <h2>What I'd tell another leader</h2>
   <ul>
-    <li><b>Make autonomy something the automation earns.</b> It runs on its own because it has passed checks you can show someone, not because you trust it.</li>
+    <li><b>Make trust something the automation earns.</b> It gets more room because it has passed checks you can show someone, and a person keeps the final call on production.</li>
     <li><b>Pick a first use case you can measure.</b> Cycle time, compliance and incidents told us quickly whether it was working.</li>
     <li><b>Bring risk and compliance in early.</b> Treat their questions as design requirements. It's much easier than defending a finished system.</li>
     <li><b>Report the value in business terms.</b> Hours returned, incidents avoided and audit findings closed are what leaders fund next time.</li>
   </ul>
 
-  <p>The same approach applies well beyond patching: service desk triage, client support, order operations, anywhere AI acts on its own. The controls come first, and the speed follows from them.</p>
+  <p>The same approach applies well beyond patching: service desk triage, client support, order operations, anywhere AI takes on real work. The controls come first, and the speed follows from them.</p>
 
-  <p class="end">I'm open to Executive Director and Senior Director roles in digital transformation, AI strategy and technology operations. Reach me at <a href="mailto:hamid.khan4153@gmail.com">hamid.khan4153@gmail.com</a> or on <a href="https://www.linkedin.com/in/hamid-m-khan-b2042654/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  <p class="end">I'm open to Director, Senior Director and VP roles in digital transformation, AI strategy and technology operations. Reach me at <a href="mailto:hamid.khan4153@gmail.com">hamid.khan4153@gmail.com</a> or on <a href="https://www.linkedin.com/in/hamid-m-khan-b2042654/" target="_blank" rel="noopener">LinkedIn</a>.</p>
 </article>
 </main>
 </body>
