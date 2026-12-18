@@ -83,6 +83,9 @@ li { margin-bottom: 8px; }
 
   <div class="callout"><p><b>The results:</b> patch cycles went from days to hours, compliance reached 100%, engineers got back about 80 hours a month, and the automation didn't cause a single incident. Over the same period change success across the organization went from 70% to 99%.</p></div>
 
+  <h2>Watch the inputs and the failures</h2>
+  <p>The same thinking carried over when we built AI agents. I paid close attention to the context layer the agents drew on and set up dbt hooks, because an agent is only as good as the context it gets. Failed tasks went to a dead-letter queue, and someone looked at it. A failure nobody sees is how a small problem becomes an incident.</p>
+
   <h2>What I'd tell another leader</h2>
   <ul>
     <li><b>Make trust something the automation earns.</b> It gets more room because it has passed checks you can show someone, and a person keeps the final call on production.</li>
